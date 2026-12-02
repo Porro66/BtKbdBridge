@@ -1,2 +1,10 @@
-# BtKbdBridge
-Small PET project Bluetooth to PS/2 keyboard bridge
+﻿Some time ago I went into all the trials and tribulations of vintage computing. I found my old 386SX PC. Replaced the battery. Added some RAM, DIY EMS card, sound card (ESS1868). Replaced old hard drives with XTIDE and CF cards. And so on and so forth... But this project is not about hardware (in general). It's
+about software. One of the installed options is IBM ROM Basic... For me always programming on C and Asm, Basic seems as a real challenge… Sort of ;-)
+Quickly I realized that typing in Basic programs gives good excersies to your fingers but consumes much time and brings typos and real bugs into the process.
+I looked around and found an Arduino board and HC-06 bluetooth module. Also, it happened, I had a 5V/3.3V level shifter in my stash. With ages I became lazy, so I tasked Google AI to make proper connections and write a code. As a result here is an outcome of this collaboration with AI - “Bluetooth to PS/2 bridge” project. It works as a bridge between PC and keyboard with ability to push data over serial bluetooth connection.
+Possibly I’ve invented a wheel and someone already did something similar, but I’m quite pleased how round it is.
+Now, I boot into IBM ROM Basic, connect from my working computer to Bt2KbdBridge, run a script to upload a Basic program of any reasonable length and go for a coffee break.
+Scripts actually has to type code not faster than vintage PC can accept. But at any rate faster than I can do it and definitely without typos.
+Motivated with results I asked AI to write some fancy programs for me and as soon I’m not a fun of Basic as a programming language, I wanted AI to use 86/386 assembler blocks of code. You can find these exercises in examples folder. Not all of them are complete, rather there are skeletons to start tinkering during long winter evenings.
+“Bluetooth to Keyboard bridge” code is rather compact to read and has all the information to build required hardware. A least how to add a level shifter one can always ask AI for. It even tells you that you might not even need any level shifter and can replace it with a resistors divider. But this is up to you.
+
