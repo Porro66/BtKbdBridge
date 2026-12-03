@@ -43,6 +43,11 @@ even need any level shifter and can replace it with a resistors divider. But thi
 Oh! One small note regarding hardware - don't forget to add four 4,7k-10k resitors into the stew. I mean,
 you have to add pullup resistors to all four PS/2 lines on both sides of the bridge.
 
+And final note regarding software - some old motherboards expect keyboard be ready almost immediately 
+after power up. Standard Arduino bootloader has quite a delay before real sketch code starts. To avoid
+keyboard failure message upon power on, burn Optiboot into your Arduino board. Optiboot doesn't incure any 
+delays.
+
 Good late tinkering guys!
 
 Andy AKA Porro
